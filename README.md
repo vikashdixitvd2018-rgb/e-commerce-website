@@ -178,6 +178,6 @@ http://localhost:3000
 
 ## Author
 
-**Akshat Tiwari**
+**Vikash Dixit**
 
 Java Backend Developer | Spring Boot | React | REST APIs | SQL
